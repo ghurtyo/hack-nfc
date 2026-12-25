@@ -12,3 +12,13 @@ I found a ticket-style design and took some inspiration from that, it just so ha
 |U1|C710403|2|$1.0918|JLCPCB|
 
 Total price: $17.27
+
+# Screenshots
+## Schematic
+![photo of schematic](Screenshots/schematic.png)
+## PCB
+![photo of super cool PCB](Screenshots/pcb.png)
+## Front
+![front of pcb in 3D viewer](Screenshots/front.png)
+## Back
+![back of pcb in 3D viewer](Screenshots/back.png)
