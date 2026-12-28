@@ -19,13 +19,13 @@ Components (4 items): $1.14
 
 Total price: $16.93
 
-C21120: https://jlcpcb.com/partdetail/21832-CL10B224KA8NNNC/C21120
+C21120: https://jlcpcb.com/partdetail/21832-CL10B224KA8NNNC/C21120 (cost for 1pc: $0.0075)
 
-C2296: https://jlcpcb.com/partdetail/C2296
+C2296: https://jlcpcb.com/partdetail/C2296 (cost for 1pc: $0.0149)
 
-C23182: https://jlcpcb.com/partdetail/23909-0603WAF470JT5E/C23182
+C23182: https://jlcpcb.com/partdetail/23909-0603WAF470JT5E/C23182 (cost for 1pc: $0.0014)
 
-C710403: https://jlcpcb.com/partdetail/NxpSemicon-NT3H2111W0FHKH/C710403
+C710403: https://jlcpcb.com/partdetail/NxpSemicon-NT3H2111W0FHKH/C710403 (cost for 1pc : $0.5458)
 
 # Screenshots
 ## Schematic

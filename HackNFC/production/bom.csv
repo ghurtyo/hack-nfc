@@ -1,5 +1,5 @@
-﻿Designator,Footprint,Quantity,Value,LCSC Part #
-C1,0603,1,220n,
-D1,0805,1,LED,
-R1,0603,1,47,
-U1,NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm,1,NT3H2111W0FHKH,C710403
+﻿Designator,Footprint,Quantity,Value,LCSC Part #,Product Link
+C1,0603,1,220n,C21120,https://jlcpcb.com/partdetail/21832-CL10B224KA8NNNC/C21120
+D1,0805,1,LED,C2296,https://jlcpcb.com/partdetail/C2296
+R1,0603,1,47,C23182,https://jlcpcb.com/partdetail/23909-0603WAF470JT5E/C23182
+U1,NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm,1,NT3H2111W0FHKH,C710403,https://jlcpcb.com/partdetail/NxpSemicon-NT3H2111W0FHKH/C710403
