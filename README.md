@@ -4,14 +4,22 @@ An NFC card I made to show off my designing skills! I also just wanted to try ou
 I found a ticket-style design and took some inspiration from that, it just so happened that I was submitting it to crossroads as well. The edge-making process was actually easier than I thought. I wish I could change the layout of the NFC antenna, but I don’t know if I could do that. The lil guy on the front and back is my persona! Gotta show my love for java (both language and drink) as well. (+ I do not actually own the nothing headphones D:)
 
 # Bill of Materials
-|Item|JLCPCB Part #|Quantity|Price|Source|
+|Item|JLCPCB Part #|Quantity|Price (in USD)|Source|
 |-|-|-|-|-|
 |C1|C21120|2|$0.0150|JLCPCB|
 |D1|C2296|2|$0.0298|JLCPCB|
 |R1|C23182|2|$0.0028|JLCPCB|
 |U1|C710403|2|$1.0918|JLCPCB|
 
-Total price: $17.27
+Total price (in USD): $16.93
+
+C21120: https://jlcpcb.com/partdetail/21832-CL10B224KA8NNNC/C21120
+
+C2296: https://jlcpcb.com/partdetail/C2296
+
+C23182: https://jlcpcb.com/partdetail/23909-0603WAF470JT5E/C23182
+
+C710403: https://jlcpcb.com/partdetail/NxpSemicon-NT3H2111W0FHKH/C710403
 
 # Screenshots
 ## Schematic
