@@ -11,7 +11,13 @@ I found a ticket-style design and took some inspiration from that, it just so ha
 |R1|C23182|2|$0.0028|JLCPCB|
 |U1|C710403|2|$1.0918|JLCPCB|
 
-Total price (in USD): $16.93
+(All in USD)
+
+PCB price: $4.00
+
+Components (4 items): $1.14
+
+Total price: $16.93
 
 C21120: https://jlcpcb.com/partdetail/21832-CL10B224KA8NNNC/C21120
 
