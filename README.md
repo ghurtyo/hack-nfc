@@ -17,7 +17,7 @@ PCB price: $4.00
 
 Components (4 items): $1.14
 
-Total price: $16.93
+Total price: $18.93
 
 C21120: https://jlcpcb.com/partdetail/21832-CL10B224KA8NNNC/C21120 (cost for 1pc: $0.0075)
 
